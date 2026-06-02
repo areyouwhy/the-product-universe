@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" fill="none">
+  
+  <g transform="translate(8 12)">
+    <path d="M52 44 L60 22 L68 38 L60 148 L44 124 Z" fill="#D8F5F5"></path>
+    <path d="M22 74 L40 60 L46 118 L32 132 Z" fill="#EAF9F9"></path>
+    <path d="M68 38 L88 6 L120 60 L104 162 L80 142 Z" fill="#BFEFEF"></path>
+    <path d="M120 60 L136 52 L126 132 L112 158 Z" fill="#A8E6E6"></path>
+  </g>
+  
+  <text x="180" y="106" font-family="-apple-system, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-weight="600" font-size="86" letter-spacing="-3" fill="#0B0F12">crystallize</text>
+</svg>
